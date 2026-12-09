@@ -1,0 +1,28 @@
+# Dependencias
+node_modules/
+
+# Reportes generados por Cucumber
+reports/
+
+# Build de Vite
+dist/
+
+# Resultados y caché de Playwright
+test-results/
+playwright-report/
+.cache/
+
+# Variables de entorno
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# Editor y sistema operativo
+.vscode/
+.idea/
+.DS_Store
